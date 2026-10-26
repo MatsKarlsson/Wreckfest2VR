@@ -14,7 +14,7 @@ Currently tested on Windows with **Meta Quest 3 through Virtual Desktop and VDXR
 
 1. Open **Wreckfest2VR.exe**. No installation or command-line arguments are needed.
 2. Connect your headset through Virtual Desktop, using VDXR as the OpenXR runtime.
-3. Start Wreckfest 2 normally. **Disable SSAO Quality** in the game's graphics settings; VR will stop if SSAO is enabled.
+3. Start Wreckfest 2 normally.
 4. Load an **offline race**, enter the cockpit and resume the game. With automatic start enabled, VR starts once the cockpit and headset are ready. You can also click **Start VR** manually.
 5. Sit comfortably, face forward and press **F8** to recenter. Recenter keeps the world level, even if your head is tilted.
 
@@ -39,4 +39,20 @@ Keep Wreckfest focused when using these controls:
 
 Settings save automatically to `%LOCALAPPDATA%\WF2VR\settings.ini`. Use **Open settings** to find them and **Desktop shortcut** to create a launcher shortcut.
 
-Keep SSAO disabled and use offline play. Some effects are incomplete, and track changes can still crash the game. If something fails, use **Open reports** to find the diagnostic logs; restart Wreckfest after a game/GPU crash before trying again.
+FPS-counter can be toggled.
+
+Some effects are incomplete, and track changes can still crash the game. If something fails, use **Open reports** to find the diagnostic logs; restart Wreckfest after a game/GPU crash before trying again.
+
+## Graphics settings
+
+Higher resolution in Settings/Graphics gives better VR Quality. Current mod needs to render 3 frames for each frame (desktop frame, left eye, right eye).
+
+## Player settings
+
+Wreckfest by default has a lot of camera displacement when crashing. To improve it adjust the following settings under Settings/Gameplay
+
+Set the following settings to 0%
+
+* camera shake strength
+* 1st person horizon stability
+* cockpit g-effects
